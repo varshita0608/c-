@@ -1,0 +1,7 @@
+replacement of loop
+functions calls 
+call stack 
+a function need to have a base case or base condition otherwise the loop will run infinitely
+
+
+recursive solution or iterative solution
